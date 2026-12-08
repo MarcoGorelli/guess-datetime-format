@@ -17,6 +17,11 @@ classifiers = [
     "Typing :: Typed",
 ]
 
+[project.urls]
+Homepage = "https://github.com/MarcoGorelli/guess-datetime-format"
+Repository = "https://github.com/MarcoGorelli/guess-datetime-format"
+Issues = "https://github.com/MarcoGorelli/guess-datetime-format/issues"
+
 [project.optional-dependencies]
 test = ["pytest"]
 
